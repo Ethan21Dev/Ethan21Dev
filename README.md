@@ -16,31 +16,31 @@
 
 ## 🚀 About me
 
-```text
-┌──(ethan㉿homelab)-[~]
-└─$ whoami
+```md
+`┌──(ethan㉿homelab)-[~]`
+`└─$ whoami`
 Ethan  // builds the tools he actually uses every day
 
-┌──(ethan㉿homelab)-[~]
-└─$ cat interests.txt
-  ▸ keyboard-driven terminal apps (TUIs) in Python + Textual
-  ▸ pushing Windows 11 on ARM further than it was built for
-  ▸ running AI models fully offline on the Snapdragon NPU
-  ▸ self-hosting everything on my 3-node Proxmox cluster
-  ▸ network forensics and security labs
-  ▸ AI agents and bots running on my own hardware
-  ▸ ESP32 boards and embedded tinkering
-  ▸ AutoCAD and engineering design
-  ▸ mountain biking
+`┌──(ethan㉿homelab)-[~]`
+`└─$ cat interests.txt`
+  - keyboard-driven terminal apps (TUIs) in Python + Textual
+  - pushing Windows 11 on ARM further than it was built for
+  - running AI models fully offline on the Snapdragon NPU
+  - self-hosting everything on my 3-node Proxmox cluster
+  - network forensics and security labs
+  - AI agents and bots running on my own hardware
+  - ESP32 boards and embedded tinkering
+  - AutoCAD and engineering design
+  - mountain biking
 
-┌──(ethan㉿homelab)-[~]
-└─$ cat now.txt
-  → building Murmur: offline push-to-talk dictation on the NPU
-  → moving the homelab into a 10" mini rack
-  → planning a dual-GPU rig for bigger local AI models
+`┌──(ethan㉿homelab)-[~]`
+`└─$ cat now.txt`
+  * building Murmur: offline push-to-talk dictation on the NPU
+  * moving the homelab into a 10" mini rack
+  * planning a dual-GPU rig for bigger local AI models
 
-┌──(ethan㉿homelab)-[~]
-└─$ █
+`┌──(ethan㉿homelab)-[~]`
+`└─$ █`
 ```
 
 ---
